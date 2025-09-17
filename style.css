@@ -1,0 +1,29 @@
+body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f0f4f8; /* Lighter background for a cleaner feel */
+            color: #2d3748; /* Darker, softer text color */
+        }
+        .btn-primary {
+            @apply bg-blue-600 hover:bg-blue-700 text-white font-semibold py-3 px-8 rounded-full shadow-lg transition duration-300 ease-in-out transform hover:-translate-y-1 focus:outline-none focus:ring-4 focus:ring-blue-300;
+        }
+        .section-heading {
+            /* Increased text size for a bigger headline and a distinct pop of color */
+            @apply text-6xl md:text-7xl font-extrabold mb-6 leading-tight;
+            color: #4f46e5; /* A vibrant indigo for the pop */
+        }
+        /* Removed .sub-heading as it's now replaced by .section-heading for former subheadings */
+        .card {
+            @apply bg-white p-8 rounded-xl shadow-lg transition duration-300 ease-in-out hover:shadow-xl border border-gray-100;
+        }
+        /* Custom animations for a smoother appearance */
+        @keyframes fadeInDown {
+            from { opacity: 0; transform: translateY(-20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .animate-fade-in-down { animation: fadeInDown 0.8s ease-out forwards; }
+        .animate-fade-in-up { animation: fadeInUp 0.8s ease-out forwards; }
+        .delay-200 { animation-delay: 0.2s; }
